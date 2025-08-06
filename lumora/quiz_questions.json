@@ -1,0 +1,1142 @@
+[
+  {
+    "question": "What is the main environmental concern affecting the Koshi River basin?",
+    "options": ["Pollution", "Flooding", "Deforestation", "Glacial melting"],
+    "correct_answer": "Flooding"
+  },
+  {
+    "question": "Which of the following is a major contributor to air pollution in Kathmandu Valley?",
+    "options": ["Brick kilns", "Car emissions", "Dust from construction", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which endangered bird species can be found in Nepal’s wetlands?",
+    "options": ["Sarus Crane", "Peacock", "Pigeon", "Kingfisher"],
+    "correct_answer": "Sarus Crane"
+  },
+  {
+    "question": "Which sector contributes most to greenhouse gas emissions in Nepal?",
+    "options": ["Transport", "Agriculture", "Industry", "Residential"],
+    "correct_answer": "Agriculture"
+  },
+  {
+    "question": "What initiative promotes the reduction of deforestation in Nepal through financial incentives?",
+    "options": ["REDD+", "Green Belt Movement", "Carbon Trading", "Earth Hour"],
+    "correct_answer": "REDD+"
+  },
+  {
+    "question": "Which mountain lake in Nepal is at risk due to glacial lake outburst floods (GLOFs)?",
+    "options": ["Tsho Rolpa", "Phewa Lake", "Rara Lake", "Tilicho Lake"],
+    "correct_answer": "Tsho Rolpa"
+  },
+  {
+    "question": "Which type of energy does the Upper Tamakoshi Hydropower Plant generate?",
+    "options": ["Solar", "Wind", "Hydropower", "Geothermal"],
+    "correct_answer": "Hydropower"
+  },
+  {
+    "question": "Which Nepalese province has the highest number of protected wildlife areas?",
+    "options": ["Province 1", "Province 2", "Bagmati Province", "Lumbini Province"],
+    "correct_answer": "Province 1"
+  },
+  {
+    "question": "What is the primary cause of water scarcity in Kathmandu Valley?",
+    "options": ["Over-extraction of groundwater", "Climate change", "Industrial pollution", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which endangered aquatic reptile is found in Nepal’s rivers?",
+    "options": ["Gharial", "Saltwater Crocodile", "King Cobra", "Alligator"],
+    "correct_answer": "Gharial"
+  },
+  {
+    "question": "What is the chemical formula of the most common air pollutant causing smog in Kathmandu?",
+    "options": ["NO2", "SO2", "CO2", "O3"],
+    "correct_answer": "NO2"
+  },
+  {
+    "question": "Which acid is primarily responsible for acid rain affecting Nepal’s forests?",
+    "options": ["Sulfuric acid", "Hydrochloric acid", "Nitric acid", "Phosphoric acid"],
+    "correct_answer": "Sulfuric acid"
+  },
+  {
+    "question": "What element is primarily released from brick kilns contributing to air pollution?",
+    "options": ["Carbon", "Sulfur", "Lead", "Mercury"],
+    "correct_answer": "Carbon"
+  },
+  {
+    "question": "Which gas is primarily responsible for the greenhouse effect and global warming?",
+    "options": ["Methane", "Carbon Dioxide", "Nitrogen", "Oxygen"],
+    "correct_answer": "Carbon Dioxide"
+  },
+  {
+    "question": "What is the common pH range of Nepal’s natural river water?",
+    "options": ["6.5-8.5", "4.0-5.0", "9.0-10.5", "3.0-4.5"],
+    "correct_answer": "6.5-8.5"
+  },
+  {
+    "question": "Which of the following is a major source of groundwater contamination in Nepal?",
+    "options": ["Industrial waste", "Plastic pollution", "Agricultural pesticides", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "What chemical compound is commonly used in Nepalese agriculture as fertilizer?",
+    "options": ["Urea", "Ammonium nitrate", "Potassium chloride", "Calcium carbonate"],
+    "correct_answer": "Urea"
+  },
+  {
+    "question": "Which chemical is responsible for the ozone layer depletion?",
+    "options": ["CFCs", "CO2", "SO2", "NOx"],
+    "correct_answer": "CFCs"
+  },
+  {
+    "question": "What type of soil is predominant in Nepal’s Terai region?",
+    "options": ["Alluvial soil", "Red soil", "Laterite soil", "Peaty soil"],
+    "correct_answer": "Alluvial soil"
+  },
+  {
+    "question": "Which metal is commonly extracted in Nepal’s mining industry?",
+    "options": ["Copper", "Gold", "Iron", "Silver"],
+    "correct_answer": "Copper"
+  },
+  {
+    "question": "Which compound is mainly responsible for eutrophication in Nepal’s water bodies?",
+    "options": ["Nitrates", "Chlorides", "Sulfates", "Carbonates"],
+    "correct_answer": "Nitrates"
+  },
+  {
+    "question": "Which natural resource in Nepal is a major source of biogas production?",
+    "options": ["Cow dung", "Wood chips", "Rice husk", "Water hyacinth"],
+    "correct_answer": "Cow dung"
+  },
+  {
+    "question": "What is the main component of natural gas found in Nepal?",
+    "options": ["Methane", "Ethane", "Propane", "Butane"],
+    "correct_answer": "Methane"
+  },
+  {
+    "question": "Which acid is present in acid rain damaging crops in Nepal?",
+    "options": ["Nitric acid", "Hydrochloric acid", "Sulfuric acid", "Citric acid"],
+    "correct_answer": "Sulfuric acid"
+  },
+  {
+    "question": "Which heavy metal contamination is a concern in Nepal’s water sources?",
+    "options": ["Lead", "Zinc", "Magnesium", "Calcium"],
+    "correct_answer": "Lead"
+  },
+  {
+    "question": "Which chemical element is essential for plant growth and commonly deficient in Nepalese soil?",
+    "options": ["Nitrogen", "Gold", "Silver", "Argon"],
+    "correct_answer": "Nitrogen"
+  },
+  {
+    "question": "Which gas is released from burning fossil fuels contributing to acid rain?",
+    "options": ["Sulfur dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
+    "correct_answer": "Sulfur dioxide"
+  },
+  {
+    "question": "Which chemical process is responsible for the formation of smog in Kathmandu?",
+    "options": ["Photochemical reactions", "Combustion", "Fermentation", "Photosynthesis"],
+    "correct_answer": "Photochemical reactions"
+  },
+  {
+    "question": "Which element is released in large quantities from volcanic activity in Nepal?",
+    "options": ["Sulfur", "Helium", "Argon", "Neon"],
+    "correct_answer": "Sulfur"
+  },
+  {
+    "question": "Which nutrient deficiency causes yellowing of leaves in crops in Nepal?",
+    "options": ["Nitrogen", "Phosphorus", "Potassium", "Calcium"],
+    "correct_answer": "Nitrogen"
+  },
+  {
+    "question": "Which molecule is a major greenhouse gas other than CO2 in Nepal?",
+    "options": ["Methane", "Oxygen", "Nitrogen", "Argon"],
+    "correct_answer": "Methane"
+  },
+  {
+    "question": "Which of the following is used as a bio-fertilizer in Nepal?",
+    "options": ["Rhizobium bacteria", "Nitric acid", "Potassium chloride", "Sulfur dioxide"],
+    "correct_answer": "Rhizobium bacteria"
+  },
+  {
+    "question": "Which pollutant gas is most responsible for respiratory issues in Kathmandu?",
+    "options": ["Particulate matter (PM2.5)", "Oxygen", "Nitrogen", "Hydrogen"],
+    "correct_answer": "Particulate matter (PM2.5)"
+  },
+  {
+    "question": "Which chemical is used to treat water in Nepal for safe drinking?",
+    "options": ["Chlorine", "Fluoride", "Bromine", "Iodine"],
+    "correct_answer": "Chlorine"
+  },
+  {
+    "question": "Which type of chemical reaction releases energy in the form of heat?",
+    "options": ["Exothermic", "Endothermic", "Neutralization", "Oxidation"],
+    "correct_answer": "Exothermic"
+  },
+  {
+    "question": "Which greenhouse gas has the highest global warming potential?",
+    "options": ["Nitrous oxide", "Carbon dioxide", "Methane", "Ozone"],
+    "correct_answer": "Nitrous oxide"
+  },
+  {
+    "question": "Which of these chemicals is commonly found in fertilizers causing water pollution?",
+    "options": ["Phosphates", "Sulfates", "Chlorides", "Nitrates"],
+    "correct_answer": "Nitrates"
+  },
+  {
+    "question": "Which plant hormone regulates growth and is used in Nepalese agriculture?",
+    "options": ["Auxin", "Cytokinin", "Gibberellin", "Ethylene"],
+    "correct_answer": "Auxin"
+  },
+  {
+    "question": "Which chemical is responsible for the blue color of some Himalayan lakes?",
+    "options": ["Copper sulfate", "Iron oxide", "Calcium carbonate", "Algae pigments"],
+    "correct_answer": "Copper sulfate"
+  },
+  {
+    "question": "Which of the following is a major source of indoor air pollution in Nepal?",
+    "options": ["Biomass cooking", "Automobile emissions", "Factory smoke", "All of the above"],
+    "correct_answer": "Biomass cooking"
+  },
+  {
+    "question": "What is the chemical composition of biogas primarily?",
+    "options": ["Methane and carbon dioxide", "Oxygen and nitrogen", "Hydrogen and oxygen", "Carbon monoxide and methane"],
+    "correct_answer": "Methane and carbon dioxide"
+  },
+  {
+    "question": "Which soil component affects water retention and fertility in Nepalese agriculture?",
+    "options": ["Clay", "Sand", "Silt", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which element is most abundant in Earth's crust and important for soil fertility in Nepal?",
+    "options": ["Oxygen", "Nitrogen", "Hydrogen", "Carbon"],
+    "correct_answer": "Oxygen"
+  },
+  {
+    "question": "Which acid is found naturally in acid rain?",
+    "options": ["Sulfuric acid", "Hydrochloric acid", "Nitric acid", "Both sulfuric and nitric acids"],
+    "correct_answer": "Both sulfuric and nitric acids"
+  },
+  {
+    "question": "Which of the following gases is NOT a greenhouse gas?",
+    "options": ["Oxygen", "Methane", "Carbon dioxide", "Nitrous oxide"],
+    "correct_answer": "Oxygen"
+  },
+   {
+    "question": "Which river basin in Nepal is most vulnerable to flooding during monsoon?",
+    "options": ["Karnali", "Koshi", "Gandaki", "Bagmati"],
+    "correct_answer": "Koshi"
+  },
+  {
+    "question": "What is the major cause of soil erosion in Nepal’s hilly areas?",
+    "options": ["Deforestation", "Overgrazing", "Intensive farming", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which gas is primarily responsible for smog formation in Kathmandu?",
+    "options": ["Ozone", "Sulfur dioxide", "Nitrogen dioxide", "Carbon monoxide"],
+    "correct_answer": "Ozone"
+  },
+  {
+    "question": "Which endangered mammal is native to Nepal’s Chitwan National Park?",
+    "options": ["One-horned rhinoceros", "Panda", "Asian elephant", "Snow leopard"],
+    "correct_answer": "One-horned rhinoceros"
+  },
+  {
+    "question": "Which renewable energy source is being promoted in Nepal to reduce reliance on wood fuel?",
+    "options": ["Hydropower", "Solar power", "Biogas", "Wind power"],
+    "correct_answer": "Biogas"
+  },
+  {
+    "question": "Which harmful chemical is commonly found in brick kiln emissions?",
+    "options": ["Carbon monoxide", "Sulfur dioxide", "Lead", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "What is the major consequence of glacial lake outburst floods (GLOFs) in Nepal?",
+    "options": ["Loss of life and property", "Increased agriculture", "Improved water supply", "None of the above"],
+    "correct_answer": "Loss of life and property"
+  },
+  {
+    "question": "Which forest type is predominant in Nepal’s Terai region?",
+    "options": ["Tropical moist deciduous forest", "Coniferous forest", "Mangrove forest", "Alpine forest"],
+    "correct_answer": "Tropical moist deciduous forest"
+  },
+  {
+    "question": "Which chemical is widely used as fertilizer but causes water pollution if overused?",
+    "options": ["Nitrates", "Phosphates", "Potassium", "Calcium"],
+    "correct_answer": "Nitrates"
+  },
+  {
+    "question": "Which endangered bird species in Nepal is known for its migratory pattern?",
+    "options": ["Sarus crane", "Peacock", "Kingfisher", "Pigeon"],
+    "correct_answer": "Sarus crane"
+  },
+  {
+    "question": "Which acid is primarily responsible for acid rain in Nepal?",
+    "options": ["Sulfuric acid", "Hydrochloric acid", "Nitric acid", "Carbonic acid"],
+    "correct_answer": "Sulfuric acid"
+  },
+  {
+    "question": "Which human activity is the biggest contributor to deforestation in Nepal?",
+    "options": ["Agricultural expansion", "Mining", "Urbanization", "Logging"],
+    "correct_answer": "Agricultural expansion"
+  },
+  {
+    "question": "Which province in Nepal has the most extensive forest cover?",
+    "options": ["Province 1", "Province 2", "Bagmati Province", "Gandaki Province"],
+    "correct_answer": "Province 1"
+  },
+  {
+    "question": "Which harmful gas is mainly released from vehicle emissions in Kathmandu?",
+    "options": ["Nitrogen oxides", "Oxygen", "Carbon dioxide", "Helium"],
+    "correct_answer": "Nitrogen oxides"
+  },
+  {
+    "question": "Which element is essential for plant growth and is commonly deficient in Nepal’s soil?",
+    "options": ["Nitrogen", "Gold", "Silver", "Argon"],
+    "correct_answer": "Nitrogen"
+  },
+  {
+    "question": "Which pollutant is commonly monitored to assess air quality in urban Nepal?",
+    "options": ["PM2.5", "Oxygen", "Nitrogen", "Hydrogen"],
+    "correct_answer": "PM2.5"
+  },
+  {
+    "question": "Which renewable energy plant is the largest in Nepal?",
+    "options": ["Upper Tamakoshi Hydropower Plant", "Kulekhani Hydropower Plant", "Solar PV Plant", "Wind Farm"],
+    "correct_answer": "Upper Tamakoshi Hydropower Plant"
+  },
+  {
+    "question": "Which natural disaster is a significant threat due to Nepal’s mountainous terrain?",
+    "options": ["Landslides", "Tsunamis", "Hurricanes", "Volcanic eruptions"],
+    "correct_answer": "Landslides"
+  },
+  {
+    "question": "Which gas causes the depletion of the ozone layer?",
+    "options": ["Chlorofluorocarbons (CFCs)", "Carbon dioxide", "Methane", "Nitrogen"],
+    "correct_answer": "Chlorofluorocarbons (CFCs)"
+  },
+  {
+    "question": "Which major river flows through the Kathmandu Valley?",
+    "options": ["Bagmati", "Koshi", "Gandaki", "Karnali"],
+    "correct_answer": "Bagmati"
+  },
+  {
+    "question": "Which chemical element is most abundant in the Earth’s crust and important for soil composition?",
+    "options": ["Oxygen", "Nitrogen", "Hydrogen", "Carbon"],
+    "correct_answer": "Oxygen"
+  },
+  {
+    "question": "Which human activity is the main source of methane emissions in Nepal?",
+    "options": ["Rice cultivation", "Deforestation", "Mining", "Vehicle emissions"],
+    "correct_answer": "Rice cultivation"
+  },
+  {
+    "question": "Which endangered animal is native to Nepal and lives in the Himalayas?",
+    "options": ["Snow leopard", "Royal Bengal tiger", "One-horned rhinoceros", "Asiatic elephant"],
+    "correct_answer": "Snow leopard"
+  },
+  {
+    "question": "Which natural resource is primarily used for biogas production in rural Nepal?",
+    "options": ["Cow dung", "Wood chips", "Rice husks", "Water hyacinth"],
+    "correct_answer": "Cow dung"
+  },
+  {
+    "question": "Which chemical compound is primarily responsible for water eutrophication?",
+    "options": ["Nitrates", "Sulfates", "Chlorides", "Carbonates"],
+    "correct_answer": "Nitrates"
+  },
+  {
+    "question": "Which endangered aquatic reptile is found in Nepal’s rivers?",
+    "options": ["Gharial", "Saltwater crocodile", "King cobra", "Alligator"],
+    "correct_answer": "Gharial"
+  },
+  {
+    "question": "Which type of soil is most common in Nepal’s Terai region?",
+    "options": ["Alluvial soil", "Red soil", "Laterite soil", "Peaty soil"],
+    "correct_answer": "Alluvial soil"
+  },
+  {
+    "question": "Which gas is the primary contributor to acid rain?",
+    "options": ["Sulfur dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
+    "correct_answer": "Sulfur dioxide"
+  },
+  {
+    "question": "Which forest management approach involves local communities in Nepal?",
+    "options": ["Community Forest User Groups", "Department of National Parks", "Ministry of Agriculture", "Water Resource Department"],
+    "correct_answer": "Community Forest User Groups"
+  },
+  {
+    "question": "Which gas has the highest global warming potential among greenhouse gases?",
+    "options": ["Nitrous oxide", "Carbon dioxide", "Methane", "Ozone"],
+    "correct_answer": "Nitrous oxide"
+  },
+  {
+    "question": "Which pollutant is a fine particulate matter harmful to human health?",
+    "options": ["PM2.5", "CO2", "O2", "N2"],
+    "correct_answer": "PM2.5"
+  },
+  {
+    "question": "Which natural hazard is common in Nepal during the monsoon season?",
+    "options": ["Floods", "Earthquakes", "Tsunamis", "Volcanic eruptions"],
+    "correct_answer": "Floods"
+  },
+  {
+    "question": "Which greenhouse gas is primarily emitted by livestock in Nepal?",
+    "options": ["Methane", "Carbon dioxide", "Nitrogen oxide", "Ozone"],
+    "correct_answer": "Methane"
+  },
+  {
+    "question": "Which of these is a major contributor to deforestation in Nepal?",
+    "options": ["Fuelwood collection", "Urbanization", "Infrastructure development", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which renewable energy source has the greatest potential in Nepal?",
+    "options": ["Hydropower", "Solar power", "Wind power", "Geothermal energy"],
+    "correct_answer": "Hydropower"
+  },
+  {
+    "question": "Which endangered bird species can be found in Koshi Tappu Wildlife Reserve?",
+    "options": ["Sarus crane", "Peacock", "Kingfisher", "Pigeon"],
+    "correct_answer": "Sarus crane"
+  },
+  {
+    "question": "Which chemical element is essential for photosynthesis in plants?",
+    "options": ["Magnesium", "Iron", "Zinc", "Copper"],
+    "correct_answer": "Magnesium"
+  },
+  {
+    "question": "Which of the following is a common indoor air pollutant in rural Nepal?",
+    "options": ["Smoke from biomass cooking", "Vehicle emissions", "Factory emissions", "None of the above"],
+    "correct_answer": "Smoke from biomass cooking"
+  },
+  {
+    "question": "Which human activity increases greenhouse gas emissions in Nepal?",
+    "options": ["Deforestation", "Industrialization", "Agriculture", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which gas is commonly used to disinfect drinking water in Nepal?",
+    "options": ["Chlorine", "Oxygen", "Nitrogen", "Hydrogen"],
+    "correct_answer": "Chlorine"
+  },
+  {
+    "question": "Which mountain lake in Nepal is threatened by glacial lake outburst floods?",
+    "options": ["Tsho Rolpa", "Phewa Lake", "Rara Lake", "Tilicho Lake"],
+    "correct_answer": "Tsho Rolpa"
+  },
+  {
+    "question": "Which natural chemical process contributes to nitrogen fixation in soil?",
+    "options": ["Rhizobium bacteria", "Photosynthesis", "Respiration", "Fermentation"],
+    "correct_answer": "Rhizobium bacteria"
+  },
+  {
+    "question": "Which element is a major component of Nepal’s limestone deposits?",
+    "options": ["Calcium", "Magnesium", "Iron", "Aluminum"],
+    "correct_answer": "Calcium"
+  },
+  {
+    "question": "Which heavy metal is a concern in Nepalese water pollution?",
+    "options": ["Lead", "Copper", "Zinc", "Magnesium"],
+    "correct_answer": "Lead"
+  },
+  {
+    "question": "Which gas is mainly responsible for the greenhouse effect?",
+    "options": ["Carbon dioxide", "Nitrogen", "Oxygen", "Hydrogen"],
+    "correct_answer": "Carbon dioxide"
+  },
+  {
+    "question": "Which chemical compound causes eutrophication leading to water body degradation?",
+    "options": ["Phosphates", "Sulfates", "Nitrates", "Carbonates"],
+    "correct_answer": "Phosphates"
+  },
+  {
+    "question": "Which of the following is a major source of methane emissions in Nepal?",
+    "options": ["Rice paddies", "Brick kilns", "Vehicle exhaust", "Forest fires"],
+    "correct_answer": "Rice paddies"
+  },
+  {
+    "question": "Which Nepalese national park is famous for Bengal tigers?",
+    "options": ["Bardiya National Park", "Chitwan National Park", "Sagarmatha National Park", "Langtang National Park"],
+    "correct_answer": "Bardiya National Park"
+  },
+  {
+    "question": "Which Nepalese national park is located in the Himalayan region?",
+    "options": ["Sagarmatha National Park", "Chitwan National Park", "Bardiya National Park", "Koshi Tappu Wildlife Reserve"],
+    "correct_answer": "Sagarmatha National Park"
+  },
+  {
+    "question": "What is the main source of air pollution in Kathmandu Valley during winter?",
+    "options": ["Vehicle emissions", "Brick kilns", "Household heating with biomass", "Dust from construction"],
+    "correct_answer": "Household heating with biomass"
+  },
+  {
+    "question": "Which gas is released during the decomposition of organic waste and contributes to greenhouse gas emissions?",
+    "options": ["Methane", "Carbon dioxide", "Nitrous oxide", "Oxygen"],
+    "correct_answer": "Methane"
+  },
+  {
+    "question": "Which natural resource is Nepal rich in that contributes to hydropower potential?",
+    "options": ["Water", "Coal", "Oil", "Natural gas"],
+    "correct_answer": "Water"
+  },
+  {
+    "question": "What type of forest is dominant in Nepal’s high mountain region?",
+    "options": ["Alpine forest", "Tropical forest", "Deciduous forest", "Mangrove forest"],
+    "correct_answer": "Alpine forest"
+  },
+  {
+    "question": "Which element is a key nutrient deficient in many Nepalese soils affecting crop yields?",
+    "options": ["Phosphorus", "Calcium", "Iron", "Magnesium"],
+    "correct_answer": "Phosphorus"
+  },
+  {
+    "question": "Which environmental agreement aims to reduce emissions of ozone-depleting substances and to which Nepal is a party?",
+    "options": ["Montreal Protocol", "Paris Agreement", "Kyoto Protocol", "Geneva Convention"],
+    "correct_answer": "Montreal Protocol"
+  },
+  {
+    "question": "What is the common term for particulate matter smaller than 2.5 micrometers that affects air quality?",
+    "options": ["PM2.5", "PM10", "CO2", "SO2"],
+    "correct_answer": "PM2.5"
+  },
+  {
+    "question": "Which endangered reptile is known for inhabiting Nepal’s rivers and wetlands?",
+    "options": ["Gharial", "Saltwater crocodile", "King cobra", "Monitor lizard"],
+    "correct_answer": "Gharial"
+  },
+  {
+    "question": "Which renewable energy source is most widely used for cooking fuel in rural Nepal?",
+    "options": ["Biogas", "Electricity", "Coal", "Solar power"],
+    "correct_answer": "Biogas"
+  },
+  {
+    "question": "Which river in Nepal is known for its potential in generating hydropower?",
+    "options": ["Karnali", "Bagmati", "Koshi", "Gandaki"],
+    "correct_answer": "Karnali"
+  },
+  {
+    "question": "What is the primary cause of groundwater depletion in Kathmandu Valley?",
+    "options": ["Over-extraction", "Pollution", "Climate change", "All of the above"],
+    "correct_answer": "Over-extraction"
+  },
+  {
+    "question": "Which gas primarily causes the greenhouse effect and global warming?",
+    "options": ["Carbon dioxide", "Nitrogen", "Oxygen", "Helium"],
+    "correct_answer": "Carbon dioxide"
+  },
+  {
+    "question": "Which type of chemical fertilizer application can lead to nitrate pollution in groundwater?",
+    "options": ["Excessive", "Adequate", "Deficient", "None"],
+    "correct_answer": "Excessive"
+  },
+  {
+    "question": "Which Nepalese province has the largest area of protected forest?",
+    "options": ["Province 1", "Province 2", "Lumbini Province", "Bagmati Province"],
+    "correct_answer": "Province 1"
+  },
+  {
+    "question": "Which gas is a major pollutant emitted by brick kilns in Nepal?",
+    "options": ["Sulfur dioxide", "Methane", "Oxygen", "Nitrogen"],
+    "correct_answer": "Sulfur dioxide"
+  },
+  {
+    "question": "Which aquatic animal is a flagship species of Nepal’s Koshi Tappu Wildlife Reserve?",
+    "options": ["Sarus crane", "One-horned rhinoceros", "Snow leopard", "King cobra"],
+    "correct_answer": "Sarus crane"
+  },
+  {
+    "question": "What is the major environmental issue caused by urbanization in Nepal?",
+    "options": ["Air pollution", "Water pollution", "Solid waste management problems", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which of the following is an effective method for reducing carbon emissions in Nepal?",
+    "options": ["Promoting renewable energy", "Increasing fossil fuel use", "Deforestation", "None of the above"],
+    "correct_answer": "Promoting renewable energy"
+  },
+  {
+    "question": "Which element in the atmosphere contributes to smog and respiratory problems?",
+    "options": ["Ozone", "Nitrogen", "Helium", "Argon"],
+    "correct_answer": "Ozone"
+  },
+  {
+    "question": "Which of the following is a major cause of water pollution in Nepal?",
+    "options": ["Industrial waste", "Agricultural runoff", "Domestic sewage", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which chemical is commonly used in Nepal to disinfect drinking water?",
+    "options": ["Chlorine", "Fluoride", "Ozone", "Carbon dioxide"],
+    "correct_answer": "Chlorine"
+  },
+  {
+    "question": "What is the major contributor to greenhouse gas emissions from agriculture in Nepal?",
+    "options": ["Livestock methane", "Pesticide use", "Fertilizer use", "Machinery emissions"],
+    "correct_answer": "Livestock methane"
+  },
+  {
+    "question": "Which forest conservation method involves community participation in Nepal?",
+    "options": ["Community Forest User Groups", "Government-only management", "Private ownership", "None"],
+    "correct_answer": "Community Forest User Groups"
+  },
+  {
+    "question": "Which mountain lake in Nepal is at risk of glacial lake outburst floods?",
+    "options": ["Tsho Rolpa", "Rara Lake", "Phewa Lake", "Tilicho Lake"],
+    "correct_answer": "Tsho Rolpa"
+  },
+  {
+    "question": "Which gas is mainly responsible for acid rain in Nepal?",
+    "options": ["Sulfur dioxide", "Carbon dioxide", "Methane", "Nitrogen"],
+    "correct_answer": "Sulfur dioxide"
+  },
+  {
+    "question": "Which chemical element is a major component of limestone found in Nepal?",
+    "options": ["Calcium", "Sodium", "Potassium", "Magnesium"],
+    "correct_answer": "Calcium"
+  },
+  {
+    "question": "Which of the following energy sources is non-renewable?",
+    "options": ["Coal", "Solar", "Wind", "Hydropower"],
+    "correct_answer": "Coal"
+  },
+  {
+    "question": "Which endangered mammal is a symbol of Nepal’s conservation efforts?",
+    "options": ["One-horned rhinoceros", "Snow leopard", "Red panda", "Asiatic elephant"],
+    "correct_answer": "One-horned rhinoceros"
+  },
+  {
+    "question": "Which human activity contributes most to deforestation in Nepal?",
+    "options": ["Agricultural expansion", "Mining", "Tourism", "Urbanization"],
+    "correct_answer": "Agricultural expansion"
+  },
+  {
+    "question": "Which of these is a greenhouse gas with a higher warming potential than CO2?",
+    "options": ["Methane", "Nitrogen", "Oxygen", "Helium"],
+    "correct_answer": "Methane"
+  },
+  {
+    "question": "Which Nepalese river is famous for its biodiversity and natural beauty?",
+    "options": ["Gandaki", "Koshi", "Bagmati", "Karnali"],
+    "correct_answer": "Gandaki"
+  },
+  {
+    "question": "Which of the following causes the depletion of the ozone layer?",
+    "options": ["Chlorofluorocarbons (CFCs)", "Carbon dioxide", "Methane", "Nitrogen oxides"],
+    "correct_answer": "Chlorofluorocarbons (CFCs)"
+  },
+  {
+    "question": "Which element is essential for photosynthesis in plants?",
+    "options": ["Magnesium", "Iron", "Calcium", "Potassium"],
+    "correct_answer": "Magnesium"
+  },
+  {
+    "question": "Which type of soil is most common in Nepal’s Terai region?",
+    "options": ["Alluvial soil", "Red soil", "Laterite soil", "Sandy soil"],
+    "correct_answer": "Alluvial soil"
+  },
+  {
+    "question": "Which endangered bird species is found in Nepal’s wetlands?",
+    "options": ["Sarus crane", "Kingfisher", "Peacock", "Pigeon"],
+    "correct_answer": "Sarus crane"
+  },
+  {
+    "question": "Which gas is a significant pollutant emitted from vehicle exhaust in Kathmandu?",
+    "options": ["Nitrogen oxides", "Oxygen", "Hydrogen", "Helium"],
+    "correct_answer": "Nitrogen oxides"
+  },
+  {
+    "question": "Which chemical compound is a major cause of water eutrophication?",
+    "options": ["Phosphates", "Chlorides", "Nitrates", "Sulfates"],
+    "correct_answer": "Phosphates"
+  },
+  {
+    "question": "Which endangered aquatic reptile is native to Nepal’s rivers?",
+    "options": ["Gharial", "Saltwater crocodile", "Alligator", "King cobra"],
+    "correct_answer": "Gharial"
+  },
+  {
+    "question": "Which acid is commonly found in acid rain affecting Nepal’s environment?",
+    "options": ["Sulfuric acid", "Hydrochloric acid", "Nitric acid", "Carbonic acid"],
+    "correct_answer": "Sulfuric acid"
+  },
+  {
+    "question": "Which element is most abundant in the Earth’s crust and important for soil composition?",
+    "options": ["Oxygen", "Nitrogen", "Hydrogen", "Carbon"],
+    "correct_answer": "Oxygen"
+  },
+  {
+    "question": "Which gas is primarily responsible for the greenhouse effect?",
+    "options": ["Carbon dioxide", "Nitrogen", "Oxygen", "Methane"],
+    "correct_answer": "Carbon dioxide"
+  },
+  {
+    "question": "Which human activity is the largest contributor to methane emissions in Nepal?",
+    "options": ["Rice cultivation", "Deforestation", "Industrial emissions", "Vehicle exhaust"],
+    "correct_answer": "Rice cultivation"
+  },
+  {
+    "question": "Which national park in Nepal is known for tiger conservation?",
+    "options": ["Bardiya National Park", "Chitwan National Park", "Sagarmatha National Park", "Langtang National Park"],
+    "correct_answer": "Bardiya National Park"
+  },
+  {
+    "question": "Which of the following is a major source of indoor air pollution in rural Nepal?",
+    "options": ["Smoke from biomass cooking", "Vehicle emissions", "Factory smoke", "None of the above"],
+    "correct_answer": "Smoke from biomass cooking"
+  },
+   {
+    "question": "Which endangered mammal is native to Nepal’s mountainous regions?",
+    "options": ["Red panda", "One-horned rhinoceros", "Asiatic elephant", "Sarus crane"],
+    "correct_answer": "Red panda"
+  },
+  {
+    "question": "Which chemical nutrient is essential for plant growth and often deficient in Nepalese soils?",
+    "options": ["Nitrogen", "Oxygen", "Hydrogen", "Carbon"],
+    "correct_answer": "Nitrogen"
+  },
+  {
+    "question": "What is the main cause of soil erosion in Nepal’s hilly regions?",
+    "options": ["Deforestation", "Urbanization", "Mining", "Agricultural intensification"],
+    "correct_answer": "Deforestation"
+  },
+  {
+    "question": "Which international environmental treaty focuses on biodiversity conservation and Nepal is a party to it?",
+    "options": ["Convention on Biological Diversity", "Kyoto Protocol", "Paris Agreement", "Montreal Protocol"],
+    "correct_answer": "Convention on Biological Diversity"
+  },
+  {
+    "question": "Which gas is a byproduct of incomplete combustion and is harmful to human health?",
+    "options": ["Carbon monoxide", "Carbon dioxide", "Methane", "Nitrogen"],
+    "correct_answer": "Carbon monoxide"
+  },
+  {
+    "question": "Which Nepalese river is the longest and has a large hydroelectric potential?",
+    "options": ["Karnali", "Bagmati", "Gandaki", "Koshi"],
+    "correct_answer": "Karnali"
+  },
+  {
+    "question": "Which process releases oxygen into the atmosphere?",
+    "options": ["Photosynthesis", "Respiration", "Combustion", "Decomposition"],
+    "correct_answer": "Photosynthesis"
+  },
+  {
+    "question": "What is the major source of water pollution in the Bagmati River?",
+    "options": ["Domestic sewage", "Industrial waste", "Agricultural runoff", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which endangered bird species can be found in Nepal’s Koshi Tappu Wildlife Reserve?",
+    "options": ["Siberian crane", "Sarus crane", "Peacock", "Kingfisher"],
+    "correct_answer": "Siberian crane"
+  },
+  {
+    "question": "Which is the largest lake in Nepal known for its biodiversity?",
+    "options": ["Rara Lake", "Phewa Lake", "Tilicho Lake", "Tsho Rolpa"],
+    "correct_answer": "Rara Lake"
+  },
+  {
+    "question": "Which gas is primarily responsible for ozone layer depletion?",
+    "options": ["Chlorofluorocarbons (CFCs)", "Methane", "Carbon dioxide", "Nitrous oxide"],
+    "correct_answer": "Chlorofluorocarbons (CFCs)"
+  },
+  {
+    "question": "Which forest type is typical in Nepal’s Terai region?",
+    "options": ["Tropical moist deciduous forest", "Alpine forest", "Coniferous forest", "Mangrove forest"],
+    "correct_answer": "Tropical moist deciduous forest"
+  },
+  {
+    "question": "What percentage of Nepal’s total land area is forested approximately?",
+    "options": ["40%", "30%", "50%", "60%"],
+    "correct_answer": "40%"
+  },
+  {
+    "question": "Which endangered aquatic reptile is native to Nepal’s river systems?",
+    "options": ["Gharial", "Saltwater crocodile", "King cobra", "Monitor lizard"],
+    "correct_answer": "Gharial"
+  },
+  {
+    "question": "Which of the following is a major contributor to air pollution in Kathmandu?",
+    "options": ["Brick kilns", "Vehicle emissions", "Dust", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which energy source contributes most to rural electrification in Nepal?",
+    "options": ["Hydropower", "Solar power", "Wind power", "Coal"],
+    "correct_answer": "Hydropower"
+  },
+  {
+    "question": "What is the major greenhouse gas emitted by livestock in Nepal?",
+    "options": ["Methane", "Carbon dioxide", "Nitrous oxide", "Oxygen"],
+    "correct_answer": "Methane"
+  },
+  {
+    "question": "Which endangered mammal is the flagship species of Chitwan National Park?",
+    "options": ["One-horned rhinoceros", "Snow leopard", "Red panda", "Asiatic elephant"],
+    "correct_answer": "One-horned rhinoceros"
+  },
+  {
+    "question": "Which gas is commonly used in Nepal to disinfect drinking water?",
+    "options": ["Chlorine", "Fluoride", "Ozone", "Carbon dioxide"],
+    "correct_answer": "Chlorine"
+  },
+  {
+    "question": "Which major environmental issue is linked with Kathmandu Valley’s rapid urbanization?",
+    "options": ["Air pollution", "Water scarcity", "Waste management", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which of the following contributes to soil pollution in Nepal?",
+    "options": ["Pesticides", "Industrial waste", "Solid waste", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "What is the main cause of deforestation in Nepal’s Terai region?",
+    "options": ["Agricultural expansion", "Urbanization", "Mining", "Wildfires"],
+    "correct_answer": "Agricultural expansion"
+  },
+  {
+    "question": "Which endangered bird species migrates to Nepal’s wetlands annually?",
+    "options": ["Siberian crane", "Peacock", "Kingfisher", "Pigeon"],
+    "correct_answer": "Siberian crane"
+  },
+  {
+    "question": "Which element is essential for chlorophyll formation in plants?",
+    "options": ["Magnesium", "Calcium", "Potassium", "Phosphorus"],
+    "correct_answer": "Magnesium"
+  },
+  {
+    "question": "Which of these is a common renewable energy source in Nepal?",
+    "options": ["Hydropower", "Coal", "Natural gas", "Oil"],
+    "correct_answer": "Hydropower"
+  },
+  {
+    "question": "Which pollutant gas is released by brick kilns in Nepal?",
+    "options": ["Sulfur dioxide", "Carbon monoxide", "Nitrogen", "Oxygen"],
+    "correct_answer": "Sulfur dioxide"
+  },
+  {
+    "question": "Which Nepalese province has the most protected wildlife areas?",
+    "options": ["Province 1", "Province 2", "Bagmati Province", "Lumbini Province"],
+    "correct_answer": "Province 1"
+  },
+  {
+    "question": "What type of energy does the Upper Tamakoshi Hydropower Plant generate?",
+    "options": ["Hydropower", "Solar", "Wind", "Geothermal"],
+    "correct_answer": "Hydropower"
+  },
+  {
+    "question": "Which international agreement is Nepal a signatory to for climate change mitigation?",
+    "options": ["Paris Agreement", "Kyoto Protocol", "Montreal Protocol", "Geneva Convention"],
+    "correct_answer": "Paris Agreement"
+  },
+  {
+    "question": "Which mountain lake is vulnerable to glacial lake outburst floods in Nepal?",
+    "options": ["Tsho Rolpa", "Phewa Lake", "Rara Lake", "Tilicho Lake"],
+    "correct_answer": "Tsho Rolpa"
+  },
+  {
+    "question": "Which of the following is the primary cause of water scarcity in Kathmandu Valley?",
+    "options": ["Over-extraction of groundwater", "Climate change", "Industrial pollution", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which endangered species is native to the high Himalayas of Nepal?",
+    "options": ["Snow leopard", "Royal Bengal tiger", "Asian elephant", "One-horned rhinoceros"],
+    "correct_answer": "Snow leopard"
+  },
+  {
+    "question": "Which is the main renewable energy source used in rural Nepal?",
+    "options": ["Biogas", "Solar power", "Wind power", "Coal"],
+    "correct_answer": "Biogas"
+  },
+  {
+    "question": "Which environmental program incentivizes reduced deforestation in Nepal?",
+    "options": ["REDD+", "Green Belt Movement", "Carbon Trading", "Earth Hour"],
+    "correct_answer": "REDD+"
+  },
+  {
+    "question": "Which gas contributes significantly to the greenhouse effect?",
+    "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Helium"],
+    "correct_answer": "Carbon dioxide"
+  },
+  {
+    "question": "Which animal is the national bird of Nepal and symbolizes peace?",
+    "options": ["Danphe (Himalayan Monal)", "Peacock", "Kingfisher", "Sarus crane"],
+    "correct_answer": "Danphe (Himalayan Monal)"
+  },
+  {
+    "question": "Which environmental concern is associated with the Koshi River basin?",
+    "options": ["Flooding", "Pollution", "Deforestation", "Glacial melting"],
+    "correct_answer": "Flooding"
+  },
+  {
+    "question": "Which type of soil is most fertile and found in Nepal’s Terai?",
+    "options": ["Alluvial soil", "Red soil", "Lateritic soil", "Sandy soil"],
+    "correct_answer": "Alluvial soil"
+  },
+  {
+    "question": "What is the chemical formula of carbon dioxide?",
+    "options": ["CO2", "CO", "O2", "CH4"],
+    "correct_answer": "CO2"
+  },
+  {
+    "question": "Which chemical element is most abundant in Earth's atmosphere?",
+    "options": ["Nitrogen", "Oxygen", "Carbon", "Hydrogen"],
+    "correct_answer": "Nitrogen"
+  },
+  {
+    "question": "Which process is primarily responsible for soil nutrient cycling?",
+    "options": ["Decomposition", "Photosynthesis", "Evaporation", "Combustion"],
+    "correct_answer": "Decomposition"
+  },
+  {
+    "question": "Which form of pollution is a major concern in Kathmandu due to vehicles?",
+    "options": ["Air pollution", "Water pollution", "Soil pollution", "Noise pollution"],
+    "correct_answer": "Air pollution"
+  },
+  {
+    "question": "Which of the following is an example of a non-renewable resource?",
+    "options": ["Coal", "Solar energy", "Wind energy", "Hydropower"],
+    "correct_answer": "Coal"
+  },
+  {
+    "question": "Which species is known as Nepal’s national animal?",
+    "options": ["Cow", "One-horned rhinoceros", "Tiger", "Elephant"],
+    "correct_answer": "Cow"
+  },
+  {
+    "question": "Which gas is primarily responsible for acid rain?",
+    "options": ["Sulfur dioxide", "Nitrogen", "Carbon dioxide", "Oxygen"],
+    "correct_answer": "Sulfur dioxide"
+  },
+  {
+    "question": "Which ecosystem is dominant in Nepal’s high mountainous region?",
+    "options": ["Alpine", "Tropical rainforest", "Mangrove", "Desert"],
+    "correct_answer": "Alpine"
+  },
+  {
+    "question": "Which soil nutrient deficiency causes yellowing of leaves in plants?",
+    "options": ["Nitrogen", "Phosphorus", "Potassium", "Calcium"],
+    "correct_answer": "Nitrogen"
+  },
+  {
+    "question": "Which river is known as the largest tributary of the Ganges in Nepal?",
+    "options": ["Koshi", "Bagmati", "Gandaki", "Karnali"],
+    "correct_answer": "Koshi"
+  },
+  {
+    "question": "Which harmful gas is produced in landfills during decomposition?",
+    "options": ["Methane", "Oxygen", "Nitrogen", "Hydrogen"],
+    "correct_answer": "Methane"
+  },
+  {
+    "question": "Which forest type is commonly found in Nepal’s mid-hill regions?",
+    "options": ["Temperate broadleaf forest", "Tropical rainforest", "Mangrove forest", "Desert scrub"],
+    "correct_answer": "Temperate broadleaf forest"
+  },
+  {
+    "question": "Which of the following is a major source of water pollution in Nepal?",
+    "options": ["Industrial waste", "Agricultural runoff", "Domestic sewage", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which endangered species is found in Nepal’s Bardiya National Park?",
+    "options": ["Royal Bengal tiger", "Snow leopard", "Red panda", "Asiatic elephant"],
+    "correct_answer": "Royal Bengal tiger"
+  },
+  {
+    "question": "Which energy source has the highest potential for development in Nepal?",
+    "options": ["Hydropower", "Coal", "Oil", "Natural gas"],
+    "correct_answer": "Hydropower"
+  },
+  {
+    "question": "Which chemical element is essential for plant flowering and fruit development?",
+    "options": ["Phosphorus", "Nitrogen", "Potassium", "Calcium"],
+    "correct_answer": "Phosphorus"
+  },
+  {
+    "question": "Which environmental hazard is caused by rapid melting of glaciers in Nepal?",
+    "options": ["Glacial lake outburst floods (GLOFs)", "Earthquakes", "Landslides", "Tsunamis"],
+    "correct_answer": "Glacial lake outburst floods (GLOFs)"
+  },
+  {
+    "question": "Which species is a major pollinator for many Nepalese crops?",
+    "options": ["Honeybee", "Butterfly", "Bat", "Mosquito"],
+    "correct_answer": "Honeybee"
+  },
+  {
+    "question": "Which practice helps in conserving soil moisture in Nepal’s dry regions?",
+    "options": ["Mulching", "Deforestation", "Overgrazing", "Burning"],
+    "correct_answer": "Mulching"
+  },
+  {
+    "question": "Which of the following contributes most to air pollution in Kathmandu?",
+    "options": ["Vehicles", "Brick kilns", "Construction dust", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which renewable energy source is commonly used in rural Nepal besides hydropower?",
+    "options": ["Biogas", "Coal", "Oil", "Natural gas"],
+    "correct_answer": "Biogas"
+  },
+  {
+    "question": "Which chemical gas is responsible for the greenhouse effect?",
+    "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Helium"],
+    "correct_answer": "Carbon dioxide"
+  },
+  {
+    "question": "Which government body manages national parks in Nepal?",
+    "options": ["Department of National Parks and Wildlife Conservation", "Ministry of Agriculture", "Water Resource Department", "Department of Forestry"],
+    "correct_answer": "Department of National Parks and Wildlife Conservation"
+  },
+  {
+    "question": "Which forest product is commonly harvested sustainably by community forest user groups in Nepal?",
+    "options": ["Firewood", "Timber", "Medicinal herbs", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which gas is used to disinfect drinking water in Nepal?",
+    "options": ["Chlorine", "Oxygen", "Carbon dioxide", "Nitrogen"],
+    "correct_answer": "Chlorine"
+  },
+  {
+    "question": "Which endangered bird species winters in Nepal’s Koshi Tappu Wildlife Reserve?",
+    "options": ["Siberian crane", "Peacock", "Kingfisher", "Pigeon"],
+    "correct_answer": "Siberian crane"
+  },
+  {
+    "question": "Which process converts atmospheric nitrogen into a form usable by plants?",
+    "options": ["Nitrogen fixation", "Photosynthesis", "Respiration", "Combustion"],
+    "correct_answer": "Nitrogen fixation"
+  },
+  {
+    "question": "Which soil type is most common in Nepal’s Terai region?",
+    "options": ["Alluvial soil", "Red soil", "Lateritic soil", "Sandy soil"],
+    "correct_answer": "Alluvial soil"
+  },
+  {
+    "question": "Which environmental issue is primarily caused by brick kilns in Nepal?",
+    "options": ["Air pollution", "Water pollution", "Soil erosion", "Deforestation"],
+    "correct_answer": "Air pollution"
+  },
+  {
+    "question": "Which endangered mammal is the flagship species of Chitwan National Park?",
+    "options": ["One-horned rhinoceros", "Snow leopard", "Red panda", "Asiatic elephant"],
+    "correct_answer": "One-horned rhinoceros"
+  },
+  {
+    "question": "Which gas is the main component of natural gas?",
+    "options": ["Methane", "Carbon dioxide", "Oxygen", "Nitrogen"],
+    "correct_answer": "Methane"
+  },
+  {
+    "question": "Which ecosystem is threatened by deforestation in Nepal’s Terai region?",
+    "options": ["Tropical moist deciduous forest", "Mangrove forest", "Alpine forest", "Desert scrub"],
+    "correct_answer": "Tropical moist deciduous forest"
+  },
+  {
+    "question": "Which renewable energy source is used in Nepal to reduce reliance on fossil fuels?",
+    "options": ["Hydropower", "Coal", "Oil", "Natural gas"],
+    "correct_answer": "Hydropower"
+  },
+  {
+    "question": "Which element is a major pollutant released by vehicles?",
+    "options": ["Nitrogen oxides", "Oxygen", "Carbon dioxide", "Helium"],
+    "correct_answer": "Nitrogen oxides"
+  },
+  {
+    "question": "Which international agreement aims to reduce global greenhouse gas emissions?",
+    "options": ["Paris Agreement", "Kyoto Protocol", "Montreal Protocol", "Geneva Convention"],
+    "correct_answer": "Paris Agreement"
+  },
+  {
+    "question": "Which mountain lake in Nepal is known for its biodiversity?",
+    "options": ["Rara Lake", "Phewa Lake", "Tilicho Lake", "Tsho Rolpa"],
+    "correct_answer": "Rara Lake"
+  },
+  {
+    "question": "Which practice helps to reduce soil erosion in Nepal’s hills?",
+    "options": ["Terracing", "Deforestation", "Overgrazing", "Slash and burn"],
+    "correct_answer": "Terracing"
+  },
+  {
+    "question": "Which gas is released by decomposing organic waste?",
+    "options": ["Methane", "Oxygen", "Nitrogen", "Hydrogen"],
+    "correct_answer": "Methane"
+  },
+  {
+    "question": "Which plant is commonly used for reforestation in Nepal?",
+    "options": ["Sal tree", "Pine", "Oak", "Bamboo"],
+    "correct_answer": "Sal tree"
+  },
+  {
+    "question": "Which endangered bird species is found in Nepal’s wetlands?",
+    "options": ["Sarus crane", "Peacock", "Kingfisher", "Pigeon"],
+    "correct_answer": "Sarus crane"
+  },
+  {
+    "question": "Which chemical nutrient is vital for root development in plants?",
+    "options": ["Phosphorus", "Nitrogen", "Potassium", "Calcium"],
+    "correct_answer": "Phosphorus"
+  },
+  {
+    "question": "Which sector contributes most to greenhouse gas emissions in Nepal?",
+    "options": ["Agriculture", "Transport", "Industry", "Residential"],
+    "correct_answer": "Agriculture"
+  },
+  {
+    "question": "Which environmental initiative promotes payment for forest conservation?",
+    "options": ["REDD+", "Green Belt Movement", "Carbon Trading", "Earth Hour"],
+    "correct_answer": "REDD+"
+  },
+  {
+    "question": "Which gas primarily causes global warming?",
+    "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Helium"],
+    "correct_answer": "Carbon dioxide"
+  },
+  {
+    "question": "Which animal is the national bird of Nepal?",
+    "options": ["Danphe (Himalayan Monal)", "Peacock", "Kingfisher", "Sarus crane"],
+    "correct_answer": "Danphe (Himalayan Monal)"
+  },
+  {
+    "question": "Which major environmental problem affects the Koshi River basin?",
+    "options": ["Flooding", "Pollution", "Deforestation", "Glacial melting"],
+    "correct_answer": "Flooding"
+  },
+  {
+    "question": "Which type of soil is most fertile in Nepal’s Terai region?",
+    "options": ["Alluvial soil", "Red soil", "Lateritic soil", "Sandy soil"],
+    "correct_answer": "Alluvial soil"
+  },
+  {
+    "question": "Which chemical formula represents methane?",
+    "options": ["CH4", "CO2", "O2", "CO"],
+    "correct_answer": "CH4"
+  },
+  {
+    "question": "Which element is most abundant in Earth's atmosphere?",
+    "options": ["Nitrogen", "Oxygen", "Carbon", "Hydrogen"],
+    "correct_answer": "Nitrogen"
+  },
+  {
+    "question": "Which process breaks down dead organic matter in soil?",
+    "options": ["Decomposition", "Photosynthesis", "Evaporation", "Combustion"],
+    "correct_answer": "Decomposition"
+  },
+  {
+    "question": "Which form of pollution is a major concern due to vehicle emissions in Kathmandu?",
+    "options": ["Air pollution", "Water pollution", "Soil pollution", "Noise pollution"],
+    "correct_answer": "Air pollution"
+  },
+  {
+    "question": "Which of these is a non-renewable resource?",
+    "options": ["Coal", "Solar energy", "Wind energy", "Hydropower"],
+    "correct_answer": "Coal"
+  }
+]

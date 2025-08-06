@@ -1,0 +1,49 @@
+{
+  "NepalEmissions": [
+    {
+      "year": 2014,
+      "co2_emission_tonnes": 7290820,
+      "ghg_emission_tonnes_co2e": 31355
+    },
+    {
+      "year": 2015,
+      "co2_emission_tonnes": 7348780,
+      "ghg_emission_tonnes_co2e": null
+    },
+    {
+      "year": 2016,
+      "co2_emission_tonnes": 10863750,
+      "ghg_emission_tonnes_co2e": null
+    },
+    {
+      "year": 2017,
+      "co2_emission_tonnes": 13369980,
+      "ghg_emission_tonnes_co2e": null
+    },
+    {
+      "year": 2018,
+      "co2_emission_tonnes": 15280470,
+      "ghg_emission_tonnes_co2e": null
+    },
+    {
+      "year": 2019,
+      "co2_emission_tonnes": 13887810,
+      "ghg_emission_tonnes_co2e": null
+    },
+    {
+      "year": 2020,
+      "co2_emission_tonnes": 14972300,
+      "ghg_emission_tonnes_co2e": 45869
+    },
+    {
+      "year": 2022,
+      "co2_emission_tonnes": 15847310,
+      "ghg_emission_tonnes_co2e": null
+    },
+    {
+      "year": 2023,
+      "co2_emission_tonnes": 18000000,
+      "ghg_emission_tonnes_co2e": null
+    }
+  ]
+}
